@@ -36,7 +36,7 @@ button { color: inherit; }
 .ordering-header { position: absolute; inset: 0 0 auto; z-index: 10; display: flex; align-items: center; justify-content: space-between; padding: 1rem 1.1rem; color: var(--nis-ink); }
 .header-menu { display: inline-flex; align-items: center; gap: .45rem; border: 1px solid var(--nis-border); border-radius: 999px; background: rgb(226 238 248 / .9); color: var(--nis-ink); padding: .55rem .8rem; font-size: .8rem; font-weight: 800; backdrop-filter: blur(12px); }
 .header-menu svg { width: 1rem; }
-.ordering-brand { display: inline-grid; gap: 0.05rem; color: white; line-height: 1; text-align: center; }
+.ordering-brand { display: inline-grid; gap: 0.05rem; color: var(--nis-ink); line-height: 1; text-align: center; }
 .ordering-brand__mark { font-size: 2rem; font-style: italic; font-weight: 700; letter-spacing: -0.08em; }
 .ordering-brand > span:last-child { font-size: 0.48rem; letter-spacing: 0.26em; }
 .header-cart { display: flex; align-items: center; gap: .4rem; border: 1px solid var(--nis-border); border-radius: 999px; background: rgb(226 238 248 / .9); color: var(--nis-ink); padding: .48rem .58rem; cursor: pointer; backdrop-filter: blur(12px); }
