@@ -133,12 +133,15 @@ const ProductCard = ({ product, quantity, onQuantityChange }: ProductCardProps) 
       <div className={`product-media${product.images.length > 1 ? ' product-media--split' : ''}`}>
         {product.images.length === 0 ? (
           <div className="product-media__placeholder">
-            <img
-              className="product-media__logo"
-              src="/brand/nis-logo.svg"
-              alt={`לוגו NIS — ${product.name}`}
-              loading="lazy"
-            />
+            <span className="product-media__brand">
+              <img
+                className="product-media__logo"
+                src="/brand/nis-logo-only-black.svg"
+                alt={`לוגו NIS — ${product.name}`}
+                loading="lazy"
+              />
+              <span aria-hidden="true">BOUTIQUE CATERING</span>
+            </span>
           </div>
         ) : product.images.map((image, index) => (
           <img
@@ -332,7 +335,8 @@ export const OrderingSite = ({ catalog }: OrderingSiteProps) => {
         <header className="ordering-header">
         <a className="header-menu" href="#catalog" aria-label="מעבר לתפריט"><Menu aria-hidden="true" /><span>תפריט</span></a>
         <a className="ordering-brand" href="#top" aria-label="NIS Boutique Catering — ראש העמוד">
-          <span className="ordering-brand__mark">Nis</span><span>BOUTIQUE CATERING</span>
+          <img className="ordering-brand__mark" src="/brand/nis-logo-only-white.svg" alt="" />
+          <span>BOUTIQUE CATERING</span>
         </a>
         <button className="header-cart" type="button" onClick={openCart}>
           <ShoppingBag aria-hidden="true" /><span>העגלה שלי</span><strong>{itemCount}</strong>
@@ -434,7 +438,10 @@ export const OrderingSite = ({ catalog }: OrderingSiteProps) => {
       </main>
 
       <footer className="ordering-footer">
-        <div className="ordering-brand ordering-brand--footer"><span className="ordering-brand__mark">Nis</span><span>BOUTIQUE CATERING</span></div>
+        <div className="ordering-brand ordering-brand--footer">
+          <img className="ordering-brand__mark" src="/brand/nis-logo-only-white.svg" alt="Nis" />
+          <span>BOUTIQUE CATERING</span>
+        </div>
         <p>תפריט בוטיק חלבי — אסתטי. בטוב טעם.</p>
         <span className="ordering-location"><MapPin aria-hidden="true" /> ביתר עילית</span>
         <a href={businessContact.phoneHref}>{businessContact.phoneDisplay}</a>
@@ -485,7 +492,10 @@ export const OrderingSite = ({ catalog }: OrderingSiteProps) => {
                       {line.product.images[0] ? (
                         <img src={`/images/${line.product.images[0]}`} alt="" />
                       ) : (
-                        <img className="cart-line-logo" src="/brand/nis-logo.svg" alt="" />
+                        <span className="cart-line-logo" aria-hidden="true">
+                          <img src="/brand/nis-logo-only-black.svg" alt="" />
+                          <small>BOUTIQUE CATERING</small>
+                        </span>
                       )}
                       <div><h3>{line.product.name}</h3><span>{line.lineTotal === null ? line.product.priceLabel : `${formatPrice(line.lineTotal)} ₪`}</span></div>
                       <div className="cart-line-actions">

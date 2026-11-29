@@ -39,16 +39,16 @@ export const sectionIds = ['top', 'experiences', 'gallery', 'process', 'contact'
 
 export const brandMedia = {
   logo: {
-    height: 610,
+    height: 315,
     responsive: false,
-    src: '/brand/nis-logo-20260619.svg',
-    width: 1060,
+    src: '/brand/nis-logo-only-black.svg',
+    width: 1080,
   },
   socialCard: {
     height: 630,
     responsive: false,
-    src: '/brand/nis-logo-card.jpg',
-    width: 945,
+    src: '/brand/nis-logo-social.png',
+    width: 1200,
   },
 } as const satisfies Readonly<Record<string, ImageAsset>>;
 

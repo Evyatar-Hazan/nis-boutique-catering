@@ -83,7 +83,7 @@ describe('NIS ordering site', () => {
     expect(screen.getByText('ביתר עילית', { selector: '.ordering-location' })).toBeInTheDocument();
     expect(container.querySelectorAll('.ordering-brand__mark')).toHaveLength(2);
     for (const brandMark of container.querySelectorAll('.ordering-brand__mark')) {
-      expect(brandMark).toHaveTextContent(/^Nis$/u);
+      expect(brandMark).toHaveAttribute('src', '/brand/nis-logo-only-white.svg');
     }
     expect(container.querySelectorAll('.product-kosher svg')).toHaveLength(products.length);
   });

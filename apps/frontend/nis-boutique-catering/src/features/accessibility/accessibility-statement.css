@@ -22,9 +22,10 @@
   line-height: 1;
 }
 
-.accessibility-brand strong {
-  font-family: var(--font-display);
-  font-size: 2rem;
+.accessibility-brand img {
+  display: block;
+  width: 5.25rem;
+  height: auto;
 }
 
 .accessibility-brand span {
@@ -135,8 +136,8 @@
     min-height: 4.75rem;
   }
 
-  .accessibility-brand strong {
-    font-size: 1.7rem;
+  .accessibility-brand img {
+    width: 4.5rem;
   }
 
   .accessibility-main {

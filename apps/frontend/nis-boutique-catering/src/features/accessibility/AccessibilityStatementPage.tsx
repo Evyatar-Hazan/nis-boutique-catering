@@ -21,7 +21,7 @@ export const AccessibilityStatementPage = () => {
 
       <header className="accessibility-header">
         <a className="accessibility-brand" href="/" aria-label="Nis Boutique Catering — חזרה לאתר">
-          <strong>Nis</strong>
+          <img src="/brand/nis-logo-only-black.svg" alt="" />
           <span>boutique catering</span>
         </a>
         <a className="accessibility-back-link" href="/">חזרה לאתר</a>

@@ -77,7 +77,7 @@ export const Footer = ({
   <footer className="site-footer">
     <div className="container footer-grid">
       <div className="footer-brand">
-        <strong>Nis</strong>
+        <img className="footer-brand-logo" src="/brand/nis-logo-only-white.svg" alt="Nis" />
         <span>boutique catering</span>
         <p>{siteMicrocopy.footerTagline}</p>
         <small className="footer-version">Version {version}</small>
