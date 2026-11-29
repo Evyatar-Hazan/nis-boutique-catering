@@ -291,6 +291,17 @@ export const products = [
     ]
   },
   {
+    "seq": 73,
+    "category": "סלטים",
+    "name": "סלט קינואה בקערה",
+    "description": "",
+    "priceIls": 180,
+    "priceUnit": null,
+    "priceLabel": null,
+    "status": "approved",
+    "images": []
+  },
+  {
     "seq": 27,
     "category": "ירקות ופלטות",
     "name": "מגש ירקות חתוכים",

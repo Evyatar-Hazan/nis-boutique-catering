@@ -47,12 +47,22 @@ describe('NIS ordering site', () => {
     const cards = container.querySelectorAll('[data-product-seq]');
 
     expect(cards).toHaveLength(products.length);
-    expect(products).toHaveLength(65);
+    expect(products).toHaveLength(66);
     expect(products.every((product) => product.status === 'approved')).toBe(true);
     expect(products.some((product) => product.seq === 59)).toBe(false);
     expect(products.filter((product) => [50, 51, 55, 56, 57, 58, 63, 64, 65, 66, 67, 68, 69, 70, 71].includes(product.seq))).toHaveLength(15);
     expect(products.find((product) => product.seq === 70)?.name).toBe('מוס טעמים משתנים - 24 יחידות');
     expect(products.find((product) => product.seq === 65)).toMatchObject({ category: 'ארוחות בוקר', name: 'ארוחת בוקר זוגית', priceIls: 300 });
+    expect(products.find((product) => product.seq === 73)).toMatchObject({
+      category: 'סלטים',
+      name: 'סלט קינואה בקערה',
+      description: '',
+      priceIls: 180,
+      images: [],
+    });
+    expect(products.findIndex((product) => product.seq === 73)).toBe(
+      products.findIndex((product) => product.seq === 26) + 1,
+    );
     expect(products.find((product) => product.seq === 66)).toMatchObject({ category: 'ארוחות בוקר', name: 'ארוחת בוקר יחיד', priceIls: 160 });
     expect(products.find((product) => product.seq === 72)).toMatchObject({
       category: 'קינוחים',
@@ -62,8 +72,8 @@ describe('NIS ordering site', () => {
       priceUnit: 'per_unit',
       images: ["72_קינוחי-קראנץ'-פירות.jpg"],
     });
-    expect(products.filter((product) => product.images.length === 0)).toHaveLength(20);
-    expect(screen.getAllByAltText(/^לוגו NIS —/u)).toHaveLength(20);
+    expect(products.filter((product) => product.images.length === 0)).toHaveLength(21);
+    expect(screen.getAllByAltText(/^לוגו NIS —/u)).toHaveLength(21);
     expect(screen.queryByText('אין תמונה')).not.toBeInTheDocument();
     expect(container.querySelector('.ordering-hero img')).toHaveAttribute('src', '/hero.jpg');
     expect(screen.getByRole('heading', { name: 'מגשי מיקס ושייקים' })).toBeInTheDocument();
