@@ -332,7 +332,7 @@ export const OrderingSite = ({ catalog }: OrderingSiteProps) => {
         <header className="ordering-header">
         <a className="header-menu" href="#catalog" aria-label="מעבר לתפריט"><Menu aria-hidden="true" /><span>תפריט</span></a>
         <a className="ordering-brand" href="#top" aria-label="NIS Boutique Catering — ראש העמוד">
-          <span className="ordering-brand__mark">Nis</span><span>BOUTIQUE CATERING</span>
+          <img className="ordering-brand__mark" src="/brand/nis-logo-only-black.svg" alt="" /><span>BOUTIQUE CATERING</span>
         </a>
         <button className="header-cart" type="button" onClick={openCart}>
           <ShoppingBag aria-hidden="true" /><span>העגלה שלי</span><strong>{itemCount}</strong>
