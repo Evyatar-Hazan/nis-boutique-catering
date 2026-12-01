@@ -38,7 +38,8 @@ button { color: inherit; }
 .header-menu svg { width: 1rem; }
 .ordering-brand { display: inline-grid; gap: 0.05rem; color: var(--nis-ink); line-height: 1; text-align: center; }
 .ordering-brand__mark { display: block; width: 5.25rem; height: auto; }
-.ordering-header .ordering-brand__mark { width: 6.4rem; height: 2.08rem; object-fit: contain; }
+.ordering-header .ordering-brand { position: relative; width: 6.4rem; height: 2.08rem; }
+.ordering-header .ordering-brand__mark { position: absolute; inset: 50% auto auto 50%; width: 100%; height: auto; aspect-ratio: 1080 / 535; transform: translate(-50%, -50%); }
 .ordering-brand > span:last-child { font-size: 0.48rem; letter-spacing: 0.26em; }
 .header-cart { display: flex; align-items: center; gap: .4rem; border: 1px solid var(--nis-border); border-radius: 999px; background: rgb(226 238 248 / .9); color: var(--nis-ink); padding: .48rem .58rem; cursor: pointer; backdrop-filter: blur(12px); }
 .header-cart svg { width: 1rem; }
