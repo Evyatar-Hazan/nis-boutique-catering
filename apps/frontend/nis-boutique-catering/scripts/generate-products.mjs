@@ -6,8 +6,8 @@ const appRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const sourcePath = path.join(appRoot, 'data', 'products.csv');
 const outputPath = path.join(appRoot, 'data', 'products.js');
 const forbiddenSeqs = new Set([59]);
-const expectedProductCount = 66;
-const expectedNoImageCount = 21;
+const expectedProductCount = 68;
+const expectedNoImageCount = 18;
 
 const parseCsv = (source) => {
   const rows = [];

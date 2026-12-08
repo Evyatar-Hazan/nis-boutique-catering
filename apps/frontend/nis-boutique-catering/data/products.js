@@ -98,7 +98,9 @@ export const products = [
     "priceUnit": null,
     "priceLabel": null,
     "status": "approved",
-    "images": []
+    "images": [
+      "10_לחמניות-חביתה---20-יחידות.jpg"
+    ]
   },
   {
     "seq": 11,
@@ -110,7 +112,8 @@ export const products = [
     "priceLabel": null,
     "status": "approved",
     "images": [
-      "11_לחמניות-סלט-ביצים---20-יחידות.jpg"
+      "11_לחמניות-סלט-ביצים---20-יחידות.jpg",
+      "11_לחמניות-סלט-ביצים---20-יחידות_2.jpg"
     ]
   },
   {
@@ -124,6 +127,19 @@ export const products = [
     "status": "approved",
     "images": [
       "12_קישים-אישיים---20-יחידות.jpg"
+    ]
+  },
+  {
+    "seq": 74,
+    "category": "מאפים",
+    "name": "פשטידת ברוקולי ללא גלוטן - 18 יחידות",
+    "description": "ברוקולי.",
+    "priceIls": 240,
+    "priceUnit": null,
+    "priceLabel": null,
+    "status": "approved",
+    "images": [
+      "74_פשטידת-ברוקולי-ללא-גלוטן---18-יחידות.jpg"
     ]
   },
   {
@@ -246,12 +262,13 @@ export const products = [
     "seq": 23,
     "category": "סלטים",
     "name": "סלט כרוב",
-    "description": "כרוב לבן/סגול, סלרי קצוץ, רצועות גזר, בצל ירוק ואגוזי פקאן.",
+    "description": "כרוב לבן/סגול, נבטים, בצל סגול וקשיו.",
     "priceIls": 180,
     "priceUnit": null,
     "priceLabel": null,
     "status": "approved",
     "images": [
+      "23_סלט-כרוב_2.jpg",
       "23_סלט-כרוב.jpg"
     ]
   },
@@ -294,12 +311,14 @@ export const products = [
     "seq": 73,
     "category": "סלטים",
     "name": "סלט קינואה בקערה",
-    "description": "",
+    "description": "קינואה, עלים ירוקים, חמוציות, פלפלים בצבעים ושקדים פרוסים.",
     "priceIls": 180,
     "priceUnit": null,
     "priceLabel": null,
     "status": "approved",
-    "images": []
+    "images": [
+      "73_סלט-קינואה-בקערה.jpg"
+    ]
   },
   {
     "seq": 27,
@@ -472,7 +491,9 @@ export const products = [
     "priceUnit": null,
     "priceLabel": null,
     "status": "approved",
-    "images": []
+    "images": [
+      "40_פסטה-רוזה.jpg"
+    ]
   },
   {
     "seq": 41,
@@ -548,6 +569,19 @@ export const products = [
     "status": "approved",
     "images": [
       "46_רביולי-גבינה-בטטה---800-גרם.jpg"
+    ]
+  },
+  {
+    "seq": 75,
+    "category": "החמים שלנו",
+    "name": "מרק - 6 ליטר",
+    "description": "כתום / בצל / ירקות - לבחירה.",
+    "priceIls": 300,
+    "priceUnit": null,
+    "priceLabel": null,
+    "status": "approved",
+    "images": [
+      "75_מרק---6-ליטר.jpg"
     ]
   },
   {
@@ -644,13 +678,14 @@ export const products = [
     "seq": 57,
     "category": "מגשי מיקס ושייקים",
     "name": "מגש עוגות שמרים",
-    "description": "שוקולד קינמון גבינה",
+    "description": "שמרים שוקולד, קינמון וגבינה.",
     "priceIls": 180,
     "priceUnit": null,
     "priceLabel": null,
     "status": "approved",
     "images": [
-      "57_מגש-עוגות-שמרים.jpg"
+      "57_מגש-עוגות-שמרים.jpg",
+      "57_מגש-עוגות-שמרים_2.jpg"
     ]
   },
   {

@@ -127,6 +127,9 @@ interface ProductCardProps {
   readonly onQuantityChange: (quantity: number) => void;
 }
 
+const productImageSrc = (seq: number, image: string) =>
+  `/images/${image}${seq === 12 ? '?v=20261208' : ''}`;
+
 const ProductCard = ({ product, quantity, onQuantityChange }: ProductCardProps) => {
   return (
     <article className={`product-card${quantity > 0 ? ' product-card--selected' : ''}`} data-product-seq={product.seq}>
@@ -146,7 +149,7 @@ const ProductCard = ({ product, quantity, onQuantityChange }: ProductCardProps) 
         ) : product.images.map((image, index) => (
           <img
             key={image}
-            src={`/images/${image}`}
+            src={productImageSrc(product.seq, image)}
             alt={`${product.name}${product.images.length > 1 ? ` — תמונה ${index + 1}` : ''}`}
             loading="lazy"
           />
@@ -490,7 +493,7 @@ export const OrderingSite = ({ catalog }: OrderingSiteProps) => {
                   {lines.map((line) => (
                     <li key={line.product.seq}>
                       {line.product.images[0] ? (
-                        <img src={`/images/${line.product.images[0]}`} alt="" />
+                        <img src={productImageSrc(line.product.seq, line.product.images[0])} alt="" />
                       ) : (
                         <span className="cart-line-logo" aria-hidden="true">
                           <img src="/brand/nis-logo-only-black.svg" alt="" />

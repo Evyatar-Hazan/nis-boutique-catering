@@ -47,7 +47,7 @@ describe('NIS ordering site', () => {
     const cards = container.querySelectorAll('[data-product-seq]');
 
     expect(cards).toHaveLength(products.length);
-    expect(products).toHaveLength(66);
+    expect(products).toHaveLength(68);
     expect(products.every((product) => product.status === 'approved')).toBe(true);
     expect(products.some((product) => product.seq === 59)).toBe(false);
     expect(products.filter((product) => [50, 51, 55, 56, 57, 58, 63, 64, 65, 66, 67, 68, 69, 70, 71].includes(product.seq))).toHaveLength(15);
@@ -56,9 +56,9 @@ describe('NIS ordering site', () => {
     expect(products.find((product) => product.seq === 73)).toMatchObject({
       category: 'סלטים',
       name: 'סלט קינואה בקערה',
-      description: '',
+      description: 'קינואה, עלים ירוקים, חמוציות, פלפלים בצבעים ושקדים פרוסים.',
       priceIls: 180,
-      images: [],
+      images: ['73_סלט-קינואה-בקערה.jpg'],
     });
     expect(products.findIndex((product) => product.seq === 73)).toBe(
       products.findIndex((product) => product.seq === 26) + 1,
@@ -72,8 +72,8 @@ describe('NIS ordering site', () => {
       priceUnit: 'per_unit',
       images: ["72_קינוחי-קראנץ'-פירות.jpg"],
     });
-    expect(products.filter((product) => product.images.length === 0)).toHaveLength(21);
-    expect(screen.getAllByAltText(/^לוגו NIS —/u)).toHaveLength(21);
+    expect(products.filter((product) => product.images.length === 0)).toHaveLength(18);
+    expect(screen.getAllByAltText(/^לוגו NIS —/u)).toHaveLength(18);
     expect(screen.queryByText('אין תמונה')).not.toBeInTheDocument();
     expect(container.querySelector('.ordering-hero img')).toHaveAttribute('src', '/hero.jpg');
     expect(screen.getByRole('heading', { name: 'מגשי מיקס ושייקים' })).toBeInTheDocument();
