@@ -338,8 +338,7 @@ export const OrderingSite = ({ catalog }: OrderingSiteProps) => {
         <header className="ordering-header">
         <a className="header-menu" href="#catalog" aria-label="מעבר לתפריט"><Menu aria-hidden="true" /><span>תפריט</span></a>
         <a className="ordering-brand" href="#top" aria-label="NIS Boutique Catering — ראש העמוד">
-          <img className="ordering-brand__mark" src="/brand/nis-logo-only-white.svg" alt="" />
-          <span>BOUTIQUE CATERING</span>
+          <img className="ordering-brand__mark" src="/brand/nis-full-black.svg#svgView(viewBox(55,450,1080,535))" width={1080} height={535} alt="" />
         </a>
         <button className="header-cart" type="button" onClick={openCart}>
           <ShoppingBag aria-hidden="true" /><span>העגלה שלי</span><strong>{itemCount}</strong>
@@ -442,7 +441,7 @@ export const OrderingSite = ({ catalog }: OrderingSiteProps) => {
 
       <footer className="ordering-footer">
         <div className="ordering-brand ordering-brand--footer">
-          <img className="ordering-brand__mark" src="/brand/nis-logo-only-white.svg" alt="Nis" />
+          <img className="ordering-brand__mark" src="/brand/nis-logo-only-black.svg" alt="Nis" />
           <span>BOUTIQUE CATERING</span>
         </div>
         <p>תפריט בוטיק חלבי — אסתטי. בטוב טעם.</p>
